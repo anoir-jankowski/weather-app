@@ -5,7 +5,6 @@ const statusText = document.getElementById("status");
 const cityName = document.getElementById("cityName");
 const temperatureEl = document.getElementById("temperature");
 const conditionEl = document.getElementById("condition");
-const weatherIcon = document.getElementById("weatherIcon");
 
 searchBtn.addEventListener("click", function () {
     const city = cityInput.value.trim();
@@ -59,7 +58,6 @@ searchBtn.addEventListener("click", function () {
             conditionEl.textContent =
                 "Weather code: " + weatherCode;
 
-            weatherIcon.removeAttribute("src");
             statusText.textContent = "";
 
             cityInput.value = "";
@@ -72,7 +70,6 @@ searchBtn.addEventListener("click", function () {
             cityName.textContent = "";
             temperatureEl.textContent = "";
             conditionEl.textContent = "";
-            weatherIcon.removeAttribute("src");
         });
 });
 

@@ -12,7 +12,7 @@ A simple weather application built with HTML, CSS, and JavaScript that retrieves
 
 - Search for weather information by city name
 - Display current temperature in Celsius
-- Display the numerical weather condition code
+- Display readable weather conditions
 - Handle empty input, unknown cities, and API errors
 - Show a loading message while fetching weather data
 - Search using the button or Enter key
